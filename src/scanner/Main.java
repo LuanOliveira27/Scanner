@@ -15,6 +15,8 @@ public class Main {
 		//sc,next
 		//sc.nextInt
 		//sc.nextDouble
+		// O ".charAt(0), IDENTIFICA APENAS A PRIMEIRA LETRA 
+		//EXEMPLO::::: x = sc.next().charAt(0);
 		System.out.println("Voce digitou:" + x);
 		
 		sc.close();
